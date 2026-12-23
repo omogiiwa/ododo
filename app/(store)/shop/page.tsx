@@ -1,0 +1,4 @@
+import type {Metadata} from "next";
+import Link from "next/link";
+export const metadata:Metadata={title:"The collection",description:"The first Ododo collection is taking shape."};
+export default function ShopPage(){return <section className="coming-page"><span className="eyebrow"><i/> THE FIRST COLLECTION</span><div className="coming-art"><img src="/brand/ododo-logo-animation.svg" alt="Ododo"/></div><h1>Something good<br/><em>is growing.</em></h1><p>We are making the first Ododo pieces with care. The collection is not open just yet — leave us a note and we will let you know when it blooms.</p><a className="button button-dark" href="mailto:hello@ododo.ng?subject=Tell%20me%20when%20Ododo%20launches">Notify me <span>↗</span></a><Link className="back-link" href="/">← Back to the garden</Link></section>}
